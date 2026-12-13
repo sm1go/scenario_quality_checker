@@ -65,6 +65,6 @@ System informuje o poprawnym dodaniu książki.
 
 ## Zespół i role
 * **Product Owner:** Prowadzący zajęcia laboratoryjne
-* **Scrum Master:** *[Imię i nazwisko]*
+* **Scrum Master:** *Kacper Noweta*
 * **Proxy Product Owner:** *[Imię i nazwisko]*
 * **Zespół deweloperski:** *[Imiona i nazwiska członków zespołu]*
