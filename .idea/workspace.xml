@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="ddec5298-a09c-455a-9c39-fa30be24617d" name="Default" comment="">
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/compiler.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/encodings.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/jarRepositories.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/jarRepositories.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__ch_qos_logback_logback_classic_1_2_3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__ch_qos_logback_logback_classic_1_2_3.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__ch_qos_logback_logback_core_1_2_3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__ch_qos_logback_logback_core_1_2_3.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_fasterxml_jackson_core_jackson_annotations_2_11_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_fasterxml_jackson_core_jackson_annotations_2_11_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_fasterxml_jackson_core_jackson_core_2_11_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_fasterxml_jackson_core_jackson_core_2_11_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_fasterxml_jackson_core_jackson_databind_2_11_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_fasterxml_jackson_core_jackson_databind_2_11_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_fasterxml_jackson_datatype_jackson_datatype_jdk8_2_11_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_fasterxml_jackson_datatype_jackson_datatype_jdk8_2_11_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_fasterxml_jackson_datatype_jackson_datatype_jsr310_2_11_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_fasterxml_jackson_datatype_jackson_datatype_jsr310_2_11_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_fasterxml_jackson_module_jackson_module_parameter_names_2_11_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_fasterxml_jackson_module_jackson_module_parameter_names_2_11_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_jayway_jsonpath_json_path_2_4_0.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_jayway_jsonpath_json_path_2_4_0.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_vaadin_external_google_android_json_0_0_20131108_vaadin1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__com_vaadin_external_google_android_json_0_0_20131108_vaadin1.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__jakarta_activation_jakarta_activation_api_1_2_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__jakarta_activation_jakarta_activation_api_1_2_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__jakarta_annotation_jakarta_annotation_api_1_3_5.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__jakarta_annotation_jakarta_annotation_api_1_3_5.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__jakarta_xml_bind_jakarta_xml_bind_api_2_3_3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__jakarta_xml_bind_jakarta_xml_bind_api_2_3_3.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__net_bytebuddy_byte_buddy_1_10_14.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__net_bytebuddy_byte_buddy_1_10_14.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__net_bytebuddy_byte_buddy_agent_1_10_14.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__net_bytebuddy_byte_buddy_agent_1_10_14.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__net_minidev_accessors_smart_1_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__net_minidev_accessors_smart_1_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__net_minidev_json_smart_2_3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__net_minidev_json_smart_2_3.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_apache_logging_log4j_log4j_api_2_13_3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_apache_logging_log4j_log4j_api_2_13_3.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_apache_logging_log4j_log4j_to_slf4j_2_13_3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_apache_logging_log4j_log4j_to_slf4j_2_13_3.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_apache_tomcat_embed_tomcat_embed_core_9_0_37.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_apache_tomcat_embed_tomcat_embed_core_9_0_37.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_apache_tomcat_embed_tomcat_embed_websocket_9_0_37.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_apache_tomcat_embed_tomcat_embed_websocket_9_0_37.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_apiguardian_apiguardian_api_1_1_0.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_apiguardian_apiguardian_api_1_1_0.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_assertj_assertj_core_3_16_1.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_assertj_assertj_core_3_16_1.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_glassfish_jakarta_el_3_0_3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_glassfish_jakarta_el_3_0_3.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_hamcrest_hamcrest_2_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_hamcrest_hamcrest_2_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_junit_jupiter_junit_jupiter_5_6_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_junit_jupiter_junit_jupiter_5_6_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_junit_jupiter_junit_jupiter_api_5_6_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_junit_jupiter_junit_jupiter_api_5_6_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_junit_jupiter_junit_jupiter_engine_5_6_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_junit_jupiter_junit_jupiter_engine_5_6_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_junit_jupiter_junit_jupiter_params_5_6_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_junit_jupiter_junit_jupiter_params_5_6_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_junit_platform_junit_platform_commons_1_6_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_junit_platform_junit_platform_commons_1_6_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_junit_platform_junit_platform_engine_1_6_2.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_junit_platform_junit_platform_engine_1_6_2.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_mockito_mockito_core_3_3_3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_mockito_mockito_core_3_3_3.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_mockito_mockito_junit_jupiter_3_3_3.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_mockito_mockito_junit_jupiter_3_3_3.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_objenesis_objenesis_2_6.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_objenesis_objenesis_2_6.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_opentest4j_opentest4j_1_2_0.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_opentest4j_opentest4j_1_2_0.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_ow2_asm_asm_5_0_4.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_ow2_asm_asm_5_0_4.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_skyscreamer_jsonassert_1_5_0.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_skyscreamer_jsonassert_1_5_0.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_slf4j_jul_to_slf4j_1_7_30.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_slf4j_jul_to_slf4j_1_7_30.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_slf4j_slf4j_api_1_7_30.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_slf4j_slf4j_api_1_7_30.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_2_3_3_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_2_3_3_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_autoconfigure_2_3_3_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_autoconfigure_2_3_3_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_2_3_3_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_2_3_3_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_json_2_3_3_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_json_2_3_3_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_logging_2_3_3_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_logging_2_3_3_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_test_2_3_3_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_test_2_3_3_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_tomcat_2_3_3_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_tomcat_2_3_3_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_web_2_3_3_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_starter_web_2_3_3_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_test_2_3_3_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_test_2_3_3_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_test_autoconfigure_2_3_3_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_boot_spring_boot_test_autoconfigure_2_3_3_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_aop_5_2_8_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_aop_5_2_8_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_beans_5_2_8_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_beans_5_2_8_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_context_5_2_8_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_context_5_2_8_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_core_5_2_8_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_core_5_2_8_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_expression_5_2_8_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_expression_5_2_8_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_jcl_5_2_8_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_jcl_5_2_8_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_test_5_2_8_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_test_5_2_8_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_web_5_2_8_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_web_5_2_8_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_webmvc_5_2_8_RELEASE.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_springframework_spring_webmvc_5_2_8_RELEASE.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_xmlunit_xmlunit_core_2_7_0.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_xmlunit_xmlunit_core_2_7_0.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_yaml_snakeyaml_1_26.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/libraries/Maven__org_yaml_snakeyaml_1_26.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/modules.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/uiDesigner.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/.idea/uiDesigner.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/ioprojectarchitecture.iml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/ioprojectarchitecture.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/src/main/java/pl/put/poznan/transformer/app/TextTransformerApplication.java" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/src/main/java/pl/put/poznan/transformer/app/TextTransformerApplication.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/src/main/java/pl/put/poznan/transformer/logic/TextTransformer.java" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/src/main/java/pl/put/poznan/transformer/logic/TextTransformer.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/src/main/java/pl/put/poznan/transformer/rest/TextTransformerController.java" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/src/main/java/pl/put/poznan/transformer/rest/TextTransformerController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/target/classes/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/target/classes/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/ioprojectarchitecture/ioprojectarchitecture/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="JsBuildToolGruntFileManager" detection-done="true" sorting="DEFINITION_ORDER" />
+  <component name="JsBuildToolPackageJson" detection-done="true" sorting="DEFINITION_ORDER" />
+  <component name="JsGulpfileManager">
+    <detection-done>true</detection-done>
+    <sorting>DEFINITION_ORDER</sorting>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="$APPLICATION_HOME_DIR$/plugins/maven/lib/maven3" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectFrameBounds">
+    <option name="x" value="1552" />
+    <option name="y" value="106" />
+    <option name="width" value="1280" />
+    <option name="height" value="877" />
+  </component>
+  <component name="ProjectId" id="1ky6jafGVWRXBPEvTgdAJgYNqlu" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "git-widget-placeholder": "main",
+    "last_opened_file_path": "D:/studia/2026-sem-zim/inżynieria/scenario_quality_checker",
+    "node.js.selected.package.tslint": "(autodetect)"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration default="true" type="Applet" factoryName="Applet">
+      <option name="HTML_USED" value="false" />
+      <option name="WIDTH" value="400" />
+      <option name="HEIGHT" value="300" />
+      <option name="POLICY_FILE" value="$APPLICATION_HOME_DIR$/bin/appletviewer.policy" />
+      <module />
+    </configuration>
+    <configuration default="true" type="#org.jetbrains.idea.devkit.run.PluginConfigurationType" factoryName="Plugin">
+      <module name="" />
+      <option name="VM_PARAMETERS" value="-Xmx512m -Xms256m -XX:MaxPermSize=250m -ea" />
+      <option name="PROGRAM_PARAMETERS" />
+      <predefined_log_file id="idea.log" enabled="true" />
+    </configuration>
+    <configuration name="TextTransformerApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="pl.put.poznan.transformer.app.TextTransformerApplication" />
+      <module name="ioprojectarchitecture" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="pl.put.poznan.transformer.app.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="Application" factoryName="Application">
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JUnit" factoryName="JUnit">
+      <option name="TEST_OBJECT" value="class" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="TestNG">
+      <option name="TEST_OBJECT" value="CLASS" />
+      <option name="WORKING_DIRECTORY" value="$MODULE_DIR$" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.TextTransformerApplication" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ddec5298-a09c-455a-9c39-fa30be24617d" name="Default" comment="" />
+      <created>1513022379114</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1513022379114</updated>
+      <workItem from="1513022386137" duration="6468000" />
+      <workItem from="1513093084300" duration="8069000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TimeTrackingManager">
+    <option name="totallyTimeSpent" value="14537000" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="221" y="43" key="#Project_Structure" timestamp="1606660679896">
+      <screen x="26" y="23" width="1414" height="877" />
+    </state>
+    <state x="221" y="43" key="#Project_Structure/26.23.1414.877/1440.-97.1920.1080@26.23.1414.877" timestamp="1606660679896" />
+    <state width="1373" height="230" key="GridCell.Tab.0.bottom" timestamp="1606661138771">
+      <screen x="26" y="23" width="1414" height="877" />
+    </state>
+    <state width="1373" height="230" key="GridCell.Tab.0.bottom/26.23.1414.877/1440.-97.1920.1080@26.23.1414.877" timestamp="1606661138771" />
+    <state width="1373" height="230" key="GridCell.Tab.0.center" timestamp="1606661138770">
+      <screen x="26" y="23" width="1414" height="877" />
+    </state>
+    <state width="1373" height="230" key="GridCell.Tab.0.center/26.23.1414.877/1440.-97.1920.1080@26.23.1414.877" timestamp="1606661138770" />
+    <state width="1373" height="230" key="GridCell.Tab.0.left" timestamp="1606661138769">
+      <screen x="26" y="23" width="1414" height="877" />
+    </state>
+    <state width="1373" height="230" key="GridCell.Tab.0.left/26.23.1414.877/1440.-97.1920.1080@26.23.1414.877" timestamp="1606661138769" />
+    <state width="1373" height="230" key="GridCell.Tab.0.right" timestamp="1606661138770">
+      <screen x="26" y="23" width="1414" height="877" />
+    </state>
+    <state width="1373" height="230" key="GridCell.Tab.0.right/26.23.1414.877/1440.-97.1920.1080@26.23.1414.877" timestamp="1606661138770" />
+    <state x="221" y="43" key="SettingsEditor" timestamp="1606660905588">
+      <screen x="26" y="23" width="1414" height="877" />
+    </state>
+    <state x="221" y="43" key="SettingsEditor/26.23.1414.877/1440.-97.1920.1080@26.23.1414.877" timestamp="1606660905588" />
+  </component>
+</project>
