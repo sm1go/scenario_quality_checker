@@ -1,2 +1,16 @@
 .idea/
 target/
+
+# Java i pliki generowane lokalnie
+out/
+*.class
+*.log
+
+# Ustawienia IDE
+*.iml
+.classpath
+.project
+.settings/
+
+# macOS
+.DS_Store
