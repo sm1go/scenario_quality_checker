@@ -7,12 +7,15 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
+import pl.put.poznan.transformer.logic.ScenarioService;
+import pl.put.poznan.transformer.logic.model.Scenario;
+import pl.put.poznan.transformer.logic.model.Step;
 import pl.put.poznan.transformer.rest.dto.CountResponse;
 
-import java.util.Map;
+import java.util.List;
 
 /**
- * Kontroler REST udostepniajacy endpointy do analizy jakosci scenariuszy.
+ * Kontroler REST udostępniający endpointy do analizy jakości scenariuszy.
  */
 @RestController
 @RequestMapping("/api/scenarios")
@@ -20,58 +23,76 @@ public class ScenarioController {
 
     private static final Logger logger = LoggerFactory.getLogger(ScenarioController.class);
 
+    private final ScenarioService service;
+
     /**
-     * Zlicza laczna liczbe krokow w przekazanym scenariuszu (lacznie z pod-scenariuszami).
+     * Tworzy kontroler z wstrzykniętym serwisem analizy scenariuszy.
      *
-     * @param scenarioPayload dane scenariusza w formacie JSON
-     * @return odpowiedz JSON z liczba krokow
+     * @param service serwis obsługujący metryki scenariuszy
      */
-    @PostMapping(value = "/steps-count", consumes = "application/json", produces = "application/json")
-    public ResponseEntity<CountResponse> countSteps(@RequestBody Map<String, Object> scenarioPayload) {
-        logger.info("Otrzymano zadanie POST /api/scenarios/steps-count");
-        validatePayload(scenarioPayload);
+    public ScenarioController(ScenarioService service) {
+        this.service = service;
+    }
 
-        String title = String.valueOf(scenarioPayload.get("title"));
-        logger.debug("Analiza liczby krokow dla scenariusza: {}", title);
+    /**
+     * Zlicza łączną liczbę kroków w przekazanym scenariuszu (łącznie z pod-scenariuszami).
+     *
+     * @param scenario scenariusz zdeserializowany z JSON
+     * @return odpowiedź JSON z liczbą kroków
+     */
+    @PostMapping(
+            value = "/steps-count",
+            consumes = "application/json",
+            produces = "application/json;charset=UTF-8"
+    )
+    public ResponseEntity<CountResponse> countSteps(@RequestBody Scenario scenario) {
+        logger.info("Otrzymano żądanie POST /api/scenarios/steps-count");
+        validateScenario(scenario);
 
-        // TODO: podpiac model Scenario oraz logike zliczania krokow (PB #2)
-        int stepsCount = 0;
-
-        CountResponse response = new CountResponse(title, "steps-count", stepsCount);
+        int stepsCount = service.countSteps(scenario);
+        CountResponse response = new CountResponse(scenario.getTitle(), "steps-count", stepsCount);
         return ResponseEntity.ok(response);
     }
 
     /**
-     * Zlicza liczbe krokow rozpoczynajacych sie od slow kluczowych (IF, ELSE, FOR EACH).
+     * Zlicza liczbę kroków rozpoczynających się od słów kluczowych (IF, ELSE, FOR EACH).
      *
-     * @param scenarioPayload dane scenariusza w formacie JSON
-     * @return odpowiedz JSON z liczba krokow ze slowami kluczowymi
+     * @param scenario scenariusz zdeserializowany z JSON
+     * @return odpowiedź JSON z liczbą kroków ze słowami kluczowymi
      */
-    @PostMapping(value = "/keywords-count", consumes = "application/json", produces = "application/json")
-    public ResponseEntity<CountResponse> countKeywords(@RequestBody Map<String, Object> scenarioPayload) {
-        logger.info("Otrzymano zadanie POST /api/scenarios/keywords-count");
-        validatePayload(scenarioPayload);
+    @PostMapping(
+            value = "/keywords-count",
+            consumes = "application/json",
+            produces = "application/json;charset=UTF-8"
+    )
+    public ResponseEntity<CountResponse> countKeywords(@RequestBody Scenario scenario) {
+        logger.info("Otrzymano żądanie POST /api/scenarios/keywords-count");
+        validateScenario(scenario);
 
-        String title = String.valueOf(scenarioPayload.get("title"));
-        logger.debug("Analiza slow kluczowych dla scenariusza: {}", title);
-
-        // TODO: podpiac model Scenario oraz logike zliczania slow kluczowych (PB #3)
-        int keywordsCount = 0;
-
-        CountResponse response = new CountResponse(title, "keywords-count", keywordsCount);
+        int keywordsCount = service.countKeywordSteps(scenario);
+        CountResponse response = new CountResponse(scenario.getTitle(), "keywords-count", keywordsCount);
         return ResponseEntity.ok(response);
     }
 
-    private void validatePayload(Map<String, Object> payload) {
-        if (payload == null || payload.isEmpty()) {
-            throw new IllegalArgumentException("Cialo zadania JSON nie moze byc puste.");
+    private void validateScenario(Scenario scenario) {
+        if (scenario == null) {
+            throw new IllegalArgumentException("Ciało żądania JSON nie może być puste.");
         }
-        if (!payload.containsKey("title") || payload.get("title") == null
-                || payload.get("title").toString().trim().isEmpty()) {
+        if (scenario.getTitle() == null || scenario.getTitle().trim().isEmpty()) {
             throw new IllegalArgumentException("Brak wymaganego pola 'title' w scenariuszu.");
         }
-        if (!payload.containsKey("steps") || payload.get("steps") == null) {
-            throw new IllegalArgumentException("Brak wymaganego pola 'steps' w scenariuszu.");
+        validateSteps(scenario.getSteps());
+    }
+
+    private void validateSteps(List<Step> steps) {
+        if (steps == null) {
+            return;
+        }
+        for (Step step : steps) {
+            if (step == null || step.getText() == null || step.getText().trim().isEmpty()) {
+                throw new IllegalArgumentException("Każdy krok scenariusza musi zawierać niepuste pole 'text'.");
+            }
+            validateSteps(step.getSubSteps());
         }
     }
 }
