@@ -64,7 +64,7 @@ System informuje o poprawnym dodaniu książki.
 ---
 
 ## Zespół i role
-* **Product Owner:** Prowadzący zajęcia laboratoryjne
+* **Product Owner:** *dr inż. Wojciech Complak*
 * **Scrum Master:** *Kacper Noweta*
-* **Proxy Product Owner:** *[Imię i nazwisko]*
-* **Zespół deweloperski:** *[Imiona i nazwiska członków zespołu]*
+* **Proxy Product Owner:** *Anna Semrau*
+* **Zespół deweloperski:** *Patryk Sioch, Maks Kuśnierz*

@@ -5,8 +5,10 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="ddec5298-a09c-455a-9c39-fa30be24617d" name="Default" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -37,6 +39,69 @@
       </MavenGeneralSettings>
     </option>
   </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0000000058215386" />
+      <entry key="S30" value="1.0071429875782802" />
+      <entry key="S60" value="1.2921364696455262" />
+      <entry key="M2" value="3.1960393303539663" />
+      <entry key="M5" value="9.051131655907735" />
+      <entry key="M10" value="13.632298969878578" />
+      <entry key="M15" value="15.708250860101462" />
+      <entry key="M30" value="18.14260539338545" />
+      <entry key="H1" value="19.513935913740887" />
+      <entry key="H2" value="20.242022414747776" />
+      <entry key="H4" value="20.617196473077158" />
+      <entry key="D1" value="20.935662800051833" />
+      <entry key="W1" value="20.990795740456193" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="1.402822853791377E-51" />
+      <entry key="MS500" value="6.751504578310037E-11" />
+      <entry key="S2" value="0.002866488089763849" />
+      <entry key="S5" value="0.0961479561330514" />
+      <entry key="S10" value="0.3100773389544168" />
+      <entry key="S30" value="0.6768574194555413" />
+      <entry key="S60" value="0.8260528301984019" />
+      <entry key="M2" value="0.9648780036018245" />
+      <entry key="M5" value="1.2815440188454965" />
+      <entry key="M10" value="1.546202802139759" />
+      <entry key="M15" value="1.6709383098875725" />
+      <entry key="M30" value="1.820476876990112" />
+      <entry key="H1" value="1.9061266239936232" />
+      <entry key="H2" value="1.9519860219154708" />
+      <entry key="H4" value="1.9757172620446344" />
+      <entry key="D1" value="1.995914020589823" />
+      <entry key="W1" value="1.9994153297084964" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="2.3943606503196716E-5" />
+      <entry key="MS500" value="0.11907974976510619" />
+      <entry key="S2" value="0.589195404602362" />
+      <entry key="S5" value="0.8874416236340952" />
+      <entry key="S10" value="1.180350788827084" />
+      <entry key="S30" value="1.6275191865705878" />
+      <entry key="S60" value="2.0872794664804846" />
+      <entry key="M2" value="4.144328177781886" />
+      <entry key="M5" value="10.325240100871504" />
+      <entry key="M10" value="15.174487453703993" />
+      <entry key="M15" value="17.376423135766142" />
+      <entry key="M30" value="19.961646359124554" />
+      <entry key="H1" value="21.419329623004412" />
+      <entry key="H2" value="22.193637998949775" />
+      <entry key="H4" value="22.592727489500426" />
+      <entry key="D1" value="22.931545634331847" />
+      <entry key="W1" value="22.9902066113808" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo"><![CDATA[{
+  "associatedIndex": 6,
+  "fromUser": false
+}]]></component>
   <component name="ProjectFrameBounds">
     <option name="x" value="1552" />
     <option name="y" value="106" />
@@ -50,9 +115,16 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
     "git-widget-placeholder": "main",
+    "kotlin-language-version-configured": "true",
     "last_opened_file_path": "D:/studia/2026-sem-zim/inżynieria/scenario_quality_checker",
-    "node.js.selected.package.tslint": "(autodetect)"
+    "node.js.detected.package.eslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm"
   }
 }]]></component>
   <component name="RunManager">
@@ -111,6 +183,13 @@
       </list>
     </recent_temporary>
   </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-ac68fc9d2b05-intellij.indexing.shared.core-IU-263.7307.353" />
+      </set>
+    </attachedChunks>
+  </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
@@ -126,6 +205,9 @@
   </component>
   <component name="TimeTrackingManager">
     <option name="totallyTimeSpent" value="14537000" />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="WindowStateProjectService">
     <state x="221" y="43" key="#Project_Structure" timestamp="1606660679896">
