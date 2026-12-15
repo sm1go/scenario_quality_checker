@@ -25,7 +25,7 @@ class ScenarioControllerTest {
 
     @Test
     void shouldReturnStepsCountForValidScenario() throws Exception {
-        String validJson = "{\"title\": \"Dodanie ksiazki\", \"steps\": [\"Bibliotekarz wybiera opcje\"]}";
+        String validJson = "{\"title\": \"Dodanie ksiazki\", \"steps\":[{\"text\": \"Bibliotekarz wybiera opcje\"}]}";
 
         mockMvc.perform(post("/api/scenarios/steps-count")
                         .contentType(MediaType.APPLICATION_JSON)
@@ -33,12 +33,14 @@ class ScenarioControllerTest {
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.scenarioTitle").value("Dodanie ksiazki"))
                 .andExpect(jsonPath("$.metric").value("steps-count"))
-                .andExpect(jsonPath("$.count").value(0));
+                .andExpect(jsonPath("$.count").value(1));
     }
 
     @Test
     void shouldReturnKeywordsCountForValidScenario() throws Exception {
-        String validJson = "{\"title\": \"Dodanie ksiazki\", \"steps\": [\"IF: warunek\"]}";
+        String validJson = "{\"title\": \"Dodanie ksiazki\", \"steps\": ["
+                + "{\"text\": \"Bibliotekarz wybiera opcje\"},"
+                + "{\"text\": \"IF: warunek\", \"subSteps\": [{\"text\": \"FOR EACH element:\"}]}]}";
 
         mockMvc.perform(post("/api/scenarios/keywords-count")
                         .contentType(MediaType.APPLICATION_JSON)
@@ -46,7 +48,7 @@ class ScenarioControllerTest {
                 .andExpect(status().isOk())
                 .andExpect(jsonPath("$.scenarioTitle").value("Dodanie ksiazki"))
                 .andExpect(jsonPath("$.metric").value("keywords-count"))
-                .andExpect(jsonPath("$.count").value(0));
+                .andExpect(jsonPath("$.count").value(2));
     }
 
     @Test

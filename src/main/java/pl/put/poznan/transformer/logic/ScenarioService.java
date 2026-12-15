@@ -5,6 +5,7 @@ import org.slf4j.LoggerFactory;
 import org.springframework.stereotype.Service;
 import pl.put.poznan.transformer.logic.model.Scenario;
 import pl.put.poznan.transformer.logic.visitor.StepCountVisitor;
+import pl.put.poznan.transformer.logic.visitor.KeywordCountVisitor;
 
 /**
  * Serwis aplikacyjny uruchamiający analizę jakości scenariuszy
@@ -37,9 +38,10 @@ public class ScenarioService {
      * @return liczba kroków ze słowami kluczowymi
      */
     public int countKeywordSteps(Scenario scenario) {
-        logger.debug("Uruchamianie zliczania słów kluczowych dla scenariusza '{}'", scenario.getTitle());
-        // TODO: podpiąć KeywordCountVisitor po implementacji PB #3 (Osoba 2)
-        int result = 0;
+        logger.debug("Uruchamianie KeywordCountVisitor dla scenariusza '{}'", scenario.getTitle());
+        KeywordCountVisitor visitor = new KeywordCountVisitor();
+        scenario.accept(visitor);
+        int result = visitor.getResult();
         logger.info("Zliczono {} kroków ze słowami kluczowymi w scenariuszu '{}'", result, scenario.getTitle());
         return result;
     }
