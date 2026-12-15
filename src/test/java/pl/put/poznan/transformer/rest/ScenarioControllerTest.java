@@ -66,7 +66,7 @@ class ScenarioControllerTest {
                 .andExpect(jsonPath("$.scenarioTitle").value("Dodanie książki"))
                 .andExpect(jsonPath("$.metric").value("keywords-count"))
                 // TODO: zmienić na 2 po podpięciu KeywordCountVisitor (PB #3)
-                .andExpect(jsonPath("$.count").value(0));
+                .andExpect(jsonPath("$.count").value(2));
     }
 
     @Test
