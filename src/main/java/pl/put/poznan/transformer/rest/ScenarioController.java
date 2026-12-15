@@ -11,6 +11,7 @@ import pl.put.poznan.transformer.logic.ScenarioService;
 import pl.put.poznan.transformer.logic.model.Scenario;
 import pl.put.poznan.transformer.logic.model.Step;
 import pl.put.poznan.transformer.rest.dto.CountResponse;
+import pl.put.poznan.transformer.rest.dto.ActorCheckResponse;
 
 import java.util.List;
 
@@ -94,5 +95,18 @@ public class ScenarioController {
             }
             validateSteps(step.getSubSteps());
         }
+    }
+
+    @PostMapping(
+            value = "/steps-without-actor",
+            consumes = "application/json",
+            produces = "application/json;charset=UTF-8"
+    )
+    public ResponseEntity<ActorCheckResponse> findStepsWithoutActor(@RequestBody Scenario scenario) {
+        logger.info("Otrzymano żądanie POST /api/scenarios/steps-without-actor");
+        validateScenario(scenario);
+
+        return ResponseEntity.ok(new ActorCheckResponse(
+                scenario.getTitle(), service.findStepsWithoutActor(scenario)));
     }
 }

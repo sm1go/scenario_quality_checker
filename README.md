@@ -68,3 +68,9 @@ System informuje o poprawnym dodaniu książki.
 * **Scrum Master:** *Kacper Noweta*
 * **Proxy Product Owner:** *Anna Semrau*
 * **Zespół deweloperski:** *Patryk Sioch, Maks Kuśnierz*
+
+---
+
+## Diagram UML
+
+![img.png](img.png)
