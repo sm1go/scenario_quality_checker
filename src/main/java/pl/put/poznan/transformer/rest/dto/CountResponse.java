@@ -28,26 +28,56 @@ public class CountResponse {
         this.count = count;
     }
 
+    /**
+     * Zwraca tytul scenariusza.
+     *
+     * @return tytul analizowanego scenariusza
+     */
     public String getScenarioTitle() {
         return scenarioTitle;
     }
 
+    /**
+     * Ustawia tytul scenariusza.
+     *
+     * @param scenarioTitle tytul analizowanego scenariusza
+     */
     public void setScenarioTitle(String scenarioTitle) {
         this.scenarioTitle = scenarioTitle;
     }
 
+    /**
+     * Zwraca nazwe metryki.
+     *
+     * @return nazwa metryki
+     */
     public String getMetric() {
         return metric;
     }
 
+    /**
+     * Ustawia nazwe metryki.
+     *
+     * @param metric nazwa metryki
+     */
     public void setMetric(String metric) {
         this.metric = metric;
     }
 
+    /**
+     * Zwraca wynik zliczania.
+     *
+     * @return obliczona wartosc
+     */
     public int getCount() {
         return count;
     }
 
+    /**
+     * Ustawia wynik zliczania.
+     *
+     * @param count obliczona wartosc
+     */
     public void setCount(int count) {
         this.count = count;
     }

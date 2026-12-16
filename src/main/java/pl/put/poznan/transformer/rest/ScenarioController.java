@@ -75,6 +75,13 @@ public class ScenarioController {
         return ResponseEntity.ok(response);
     }
 
+    /**
+     * Sprawdza, czy scenariusz ma tytuł i czy wszystkie jego kroki mają tekst.
+     *
+     * @param scenario sprawdzany scenariusz
+     * @throws IllegalArgumentException gdy scenariusz jest pusty (null), nie ma tytułu
+     *                                  lub któryś krok nie ma tekstu
+     */
     private void validateScenario(Scenario scenario) {
         if (scenario == null) {
             throw new IllegalArgumentException("Ciało żądania JSON nie może być puste.");
@@ -85,6 +92,12 @@ public class ScenarioController {
         validateSteps(scenario.getSteps());
     }
 
+    /**
+     * Rekurencyjnie sprawdza, czy kroki i pod-kroki mają niepusty tekst.
+     *
+     * @param steps sprawdzane kroki; {@code null} jest pomijany
+     * @throws IllegalArgumentException gdy krok jest pusty (null) lub nie ma tekstu
+     */
     private void validateSteps(List<Step> steps) {
         if (steps == null) {
             return;
@@ -97,6 +110,12 @@ public class ScenarioController {
         }
     }
 
+    /**
+     * Wyszukuje kroki, które nie rozpoczynają się od nazwy aktora.
+     *
+     * @param scenario scenariusz zdeserializowany z JSON
+     * @return odpowiedź JSON z tytułem scenariusza i listą kroków bez aktora
+     */
     @PostMapping(
             value = "/steps-without-actor",
             consumes = "application/json",

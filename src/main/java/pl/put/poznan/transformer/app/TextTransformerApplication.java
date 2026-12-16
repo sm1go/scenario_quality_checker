@@ -9,6 +9,11 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 @SpringBootApplication(scanBasePackages = {"pl.put.poznan.transformer"})
 public class TextTransformerApplication {
 
+    /**
+     * Uruchamia aplikację.
+     *
+     * @param args argumenty wiersza poleceń
+     */
     public static void main(String[] args) {
         SpringApplication.run(TextTransformerApplication.class, args);
     }
