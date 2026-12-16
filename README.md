@@ -73,4 +73,4 @@ System informuje o poprawnym dodaniu książki.
 
 ## Diagram UML
 
-![img.png](img.png)
+![Diagram klas UML](docs/uml/sqc-class-diagram.png)
