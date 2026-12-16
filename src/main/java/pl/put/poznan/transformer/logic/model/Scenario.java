@@ -70,34 +70,74 @@ public class Scenario implements ScenarioElement {
         }
     }
 
+    /**
+     * Zwraca tytuł scenariusza.
+     *
+     * @return tytuł scenariusza
+     */
     public String getTitle() {
         return title;
     }
 
+    /**
+     * Ustawia tytuł scenariusza.
+     *
+     * @param title tytuł scenariusza
+     */
     public void setTitle(String title) {
         this.title = title;
     }
 
+    /**
+     * Zwraca aktorów zewnętrznych.
+     *
+     * @return lista aktorów; pusta, gdy nie ma żadnego
+     */
     public List<String> getActors() {
         return actors;
     }
 
+    /**
+     * Ustawia aktorów zewnętrznych.
+     *
+     * @param actors lista aktorów; {@code null} jest zamieniany na pustą listę
+     */
     public void setActors(List<String> actors) {
         this.actors = actors != null ? actors : new ArrayList<>();
     }
 
+    /**
+     * Zwraca aktora systemowego.
+     *
+     * @return nazwa aktora systemowego
+     */
     public String getSystemActor() {
         return systemActor;
     }
 
+    /**
+     * Ustawia aktora systemowego.
+     *
+     * @param systemActor nazwa aktora systemowego
+     */
     public void setSystemActor(String systemActor) {
         this.systemActor = systemActor;
     }
 
+    /**
+     * Zwraca kroki najwyższego poziomu.
+     *
+     * @return lista kroków; pusta dla pustego scenariusza
+     */
     public List<Step> getSteps() {
         return steps;
     }
 
+    /**
+     * Ustawia kroki najwyższego poziomu.
+     *
+     * @param steps lista kroków; {@code null} jest zamieniany na pustą listę
+     */
     public void setSteps(List<Step> steps) {
         this.steps = steps != null ? steps : new ArrayList<>();
     }

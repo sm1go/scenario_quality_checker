@@ -68,18 +68,38 @@ public class Step implements ScenarioElement {
         }
     }
 
+    /**
+     * Zwraca tekst kroku.
+     *
+     * @return tekst kroku
+     */
     public String getText() {
         return text;
     }
 
+    /**
+     * Ustawia tekst kroku.
+     *
+     * @param text tekst kroku
+     */
     public void setText(String text) {
         this.text = text;
     }
 
+    /**
+     * Zwraca pod-kroki.
+     *
+     * @return lista pod-kroków; pusta, gdy krok nie ma pod-scenariusza
+     */
     public List<Step> getSubSteps() {
         return subSteps;
     }
 
+    /**
+     * Ustawia pod-kroki.
+     *
+     * @param subSteps lista pod-kroków; {@code null} jest zamieniany na pustą listę
+     */
     public void setSubSteps(List<Step> subSteps) {
         this.subSteps = subSteps != null ? subSteps : new ArrayList<>();
     }
