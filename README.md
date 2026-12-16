@@ -59,7 +59,7 @@ System informuje o poprawnym dodaniu książki.
 
 ## Przydatne linki
 * **Zasady punktowania sprintów i Definition of Done (DoD):** *https://docs.google.com/spreadsheets/d/e/2PACX-1vTn6j3M8pmGEzrsQk8mXse7lVHUdhYWkfxbkQiYI23rBtwM4N3bWw0qtupW-gesfCkcYasnZ-eEXl-F/pubhtml*
-* **Tablica / Issues (Product Backlog i Sprint Backlog):** *https://docs.google.com/spreadsheets/d/1BweH5pD-4dlNinWctB9nEgDQ_WgQvzzC/edit?gid=2145818532#gid=2145818532*
+* **Tablica / Issues (Product Backlog i Sprint Backlog\Github issues):** *https://docs.google.com/spreadsheets/d/1BweH5pD-4dlNinWctB9nEgDQ_WgQvzzC/edit?gid=2145818532#gid=2145818532 \ https://github.com/sm1go/scenario_quality_checker/issues*
 
 ---
 
